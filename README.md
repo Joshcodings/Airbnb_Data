@@ -12,13 +12,13 @@
 - Areas with highest prices or availability.
 
 ✅ Supply & demand:
-- Distribution of room types (entire home, private room, shared)
-- Average price by room type and location
-- Most reviewed areas (demand proxy)
+- Distribution of room types (entire home, private room, shared).
+- Average price by room type and location.
+- Most reviewed areas (demand proxy).
 
 ✅ Availability:
 - Availability across room types
-- Flag listings with <30 days availability (seasonal/long-term)
+- Flag listings with <30 days availability (seasonal/long-term).
 
 ✅ Estimated revenue:
 - Calculated based on price × minimum nights × reviews per month × 12
